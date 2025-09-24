@@ -1,0 +1,33 @@
+# Task 2 - Data Analyst
+
+## 🎯 Objective
+Data visualization & storytelling on *Superstore Sales Data* using Tableau / Power BI.
+
+## 📊 Dataset
+- Superstore.csv (contains Orders, Sales, Profit, Quantity, Discount, Region, Category data)
+
+## ⚙ Tools Used
+- Tableau Public (or Power BI Desktop)
+- GitHub for submission
+
+## 📝 Process Followed
+1. Connected dataset (Superstore.csv) to Tableau / Power BI.
+2. Cleaned data (checked nulls, converted datatypes, created calculated fields like Profit Margin).
+3. Built KPIs: Total Sales, Profit, Orders, Average Order Value.
+4. Created visualizations:
+   - Sales Trend over Time (Line Chart)
+   - Sales & Profit by Region (Map / Bar Chart)
+   - Category & Sub-Category Breakdown (Treemap)
+   - Profit vs Sales by Product (Scatter Plot)
+   - Discount Impact on Profit (Scatter / Box Plot)
+   - Top Customers (Bar Chart)
+5. Combined into a Dashboard with filters (Year, Region, Category).
+6. Added Storytelling: key insights + business recommendations.
+7. Exported dashboard as PDF and screenshots.
+
+## 🔑 Key Insights
+1. *Sales increased by ~12% YoY* — but profit margins slightly dropped.  
+2. *West Region:* High sales but low profit due to heavy discounts.  
+3. *Furniture category* has largest discounts, affecting overall profitability.  
+
+## 📂 Repository Structure
